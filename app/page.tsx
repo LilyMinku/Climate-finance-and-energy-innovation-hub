@@ -12,7 +12,7 @@ export default function HomePage() {
           <div className="inline-flex items-center gap-2 mb-6 text-emerald-300">
             <Leaf className="w-6 h-6" />
             <span className="text-sm font-medium tracking-wide uppercase">
-              Presidential Initiative on Climate Change
+              Presidential Initiative on Climate Change Renewable Energy and Food Security
             </span>
           </div>
           <h1 className="text-5xl md:text-7xl font-bold mb-6 text-balance leading-tight">
@@ -40,7 +40,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* About PI-CREF */}
+      {/* About CFEI Hub */}
       <section className="py-24 bg-background">
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-16 items-center">
@@ -74,7 +74,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Project Components */}
+      {/* Workstreams */}
       <section className="py-24 bg-muted/30">
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-16">
