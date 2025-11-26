@@ -45,16 +45,14 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-16 items-center">
             <div>
-              <h2 className="text-4xl md:text-5xl font-bold mb-6 text-balance">About PI-CREF</h2>
+              <h2 className="text-4xl md:text-5xl font-bold mb-6 text-balance">About CFEI Hub</h2>
               <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
-                The Presidential Initiative on Climate Change, Renewable Energy and Food Security (PI-CREF) operates
-                under the Office of the President, Republic of Sierra Leone.
+        The Climate Finance and Energy Innovation Hub – Sierra Leone (CFEIH–SL) was established in 2025 under a partnership between the Government of Sierra Leone and the OPEC Fund for International Development (OFID) to support national development priorities. 
+
               </p>
               <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
-                Our mandate is to leverage support for related Ministries, Departments and Agencies (MDAs) to develop,
-                manage, coordinate and strategically align public policy and national development efforts to drive
-                effective delivery of climate change actions, universal access to sustainable energy, and food and
-                nutrition security programmes.
+                The Hub operates as a national coordination mechanism to unlock international climate finance, strengthen project pipeline development, and drive innovation in clean energy and climate action.
+CFEIH–SL is mandated to facilitate the operationalization of the Just Energy Transition and Green Growth Plan, the National Clean Cooking Strategy, and other climate and energy sector strategies under Sierra Leone’s Medium-Term National Development Plan (MTNDP) 2024–2030.
               </p>
               <div className="flex items-center gap-3 text-sm text-muted-foreground mt-8">
                 <Globe className="w-5 h-5 text-[#0f4d3a]" />
@@ -78,7 +76,7 @@ export default function HomePage() {
       <section className="py-24 bg-muted/30">
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-bold mb-6 text-balance">Project Components</h2>
+            <h2 className="text-4xl md:text-5xl font-bold mb-6 text-balance">Workstreams</h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto text-pretty leading-relaxed">
               Three interrelated components working together to establish and operationalize the Hub
             </p>
@@ -359,7 +357,7 @@ export default function HomePage() {
                 </li>
                 <li>
                   <a href="#" className="hover:text-white transition-colors">
-                    Project Components
+                    Workstreams
                   </a>
                 </li>
                 <li>
